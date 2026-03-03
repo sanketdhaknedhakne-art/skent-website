@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKENT | Define Your Presence</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --gold:#c6a85b;
+    --emerald:#0f1f1b;
+    --dark:#0a0a0a;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    background:var(--dark);
+    color:#eaeaea;
+    overflow-x:hidden;
+}
+
+/* Smooth Fade Animation */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+section{
+    padding:120px 8%;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(180deg, #000000 0%, #0f1f1b 100%);
+}
+
+.hero h1{
+    font-family:'Playfair Display', serif;
+    font-size:80px;
+    letter-spacing:6px;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:20px;
+    opacity:0.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 36px;
+    margin-top:30px;
+    border:1px solid var(--gold);
+    color:var(--gold);
+    text-decoration:none;
+    letter-spacing:1px;
+    transition:0.4s ease;
+}
+.btn:hover{
+    background:var(--gold);
+    color:#000;
+}
+
+/* STORY */
+
+.story{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+.story h2{
+    font-family:'Playfair Display', serif;
+    font-size:40px;
+}
+.story p{
+    margin-top:30px;
+    line-height:1.8;
+    opacity:0.75;
+}
+.quote{
+    margin-top:50px;
+    font-style:italic;
+    color:var(--gold);
+}
+
+/* COLLECTION */
+
+.collection h2{
+    text-align:center;
+    font-family:'Playfair Display', serif;
+    font-size:42px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:50px;
+    margin-top:80px;
+}
+
+.card{
+    padding:50px 30px;
+    backdrop-filter:blur(12px);
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(198,168,91,0.15);
+    transition:0.4s ease;
+}
+.card:hover{
+    transform:translateY(-15px);
+    border-color:var(--gold);
+    box-shadow:0 0 30px rgba(198,168,91,0.2);
+}
+.card h3{
+    font-family:'Playfair Display', serif;
+    margin-bottom:20px;
+}
+.card p{
+    font-size:14px;
+    opacity:0.7;
+}
+
+/* WHY */
+
+.why{
+    background:var(--emerald);
+    text-align:center;
+}
+.why h2{
+    font-family:'Playfair Display', serif;
+    font-size:40px;
+}
+.why ul{
+    list-style:none;
+    margin-top:50px;
+}
+.why li{
+    margin:18px 0;
+    opacity:0.8;
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+}
+.contact h2{
+    font-family:'Playfair Display', serif;
+    font-size:38px;
+}
+
+.footer{
+    text-align:center;
+    padding:40px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    font-size:14px;
+    opacity:0.6;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:48px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero fade">
+    <h1>SKENT</h1>
+    <p>Define Your Presence</p>
+    <p style="font-size:16px;">A fragrance crafted for those who don’t explain themselves.</p>
+    <a href="#collection" class="btn">Explore the Collection</a>
+</section>
+
+<section class="story fade">
+    <h2>Brand Story</h2>
+    <p>
+        SKENT is a modern global fragrance house born from presence, memory, and silent power.
+        Inspired by confidence, elegance, and emotional depth.
+        Not loud. Not aggressive. Unforgettable.
+    </p>
+    <div class="quote">
+        “They may forget the moment. They won’t forget the SKENT.”
+    </div>
+</section>
+
+<section id="collection" class="collection fade">
+    <h2>Luxury Collection</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>SKENT NOIR</h3>
+            <p>Deep, bold, mysterious. Designed for night authority.</p>
+        </div>
+
+        <div class="card">
+            <h3>SKENT ÉLITE</h3>
+            <p>Refined, clean, timeless luxury for leaders.</p>
+        </div>
+
+        <div class="card">
+            <h3>SKENT ORO</h3>
+            <p>Gold-accented warmth. Wealth and control.</p>
+        </div>
+
+        <div class="card">
+            <h3>SKENT VERDE</h3>
+            <p>Fresh yet dark elegance. Modern depth.</p>
+        </div>
+
+        <div class="card">
+            <h3>SKENT SIGNATURE</h3>
+            <p>Balanced, iconic, unforgettable identity.</p>
+        </div>
+
+        <div class="card">
+            <h3>SKENT ABSOLUTE</h3>
+            <p>Most luxurious, rare and intense aura.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="why fade">
+    <h2>Why SKENT</h2>
+    <ul>
+        <li>Designed for presence, not attention</li>
+        <li>Global luxury standards</li>
+        <li>Long-lasting premium fragrance identity</li>
+        <li>Minimal. Powerful. Unforgettable.</li>
+    </ul>
+</section>
+
+<section class="contact fade">
+    <h2>Connect</h2>
+    <a href="https://wa.me/919270839091" class="btn">Connect on WhatsApp</a>
+    <p style="margin-top:20px;">
+        Instagram: <a href="https://www.instagram.com/skent.co?igsh=d3VlcjRlYnE4NTRy" style="color:#c6a85b;">@skent.co</a>
+    </p>
+</section>
+
+<div class="footer">
+    Silent power. Loud presence.<br>
+    Founder — Sanket
+</div>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+const appearOptions = { threshold:0.2 };
+
+const appearOnScroll = new IntersectionObserver(function(entries,observer){
+    entries.forEach(entry=>{
+        if(!entry.isIntersecting) return;
+        entry.target.classList.add('show');
+        observer.unobserve(entry.target);
+    });
+}, appearOptions);
+
+faders.forEach(fader=>{
+    appearOnScroll.observe(fader);
+});
+</script>
+
+</body>
+</html>
